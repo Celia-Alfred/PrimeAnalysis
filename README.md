@@ -31,6 +31,5 @@
 - `data/` – Folder containing raw data (if applicable)
 - `README.md` – Project documentation
 
-## 🔗 Contact
-For any queries or suggestions, feel free to reach out!
+
 
